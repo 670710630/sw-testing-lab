@@ -3,3 +3,4 @@ D1,1-50,Valid,ไม่คิดค่าระยะทางเพิ่ม
 D2,51-200,Valid,+50
 D3,201-500,Valid,+100
 D4,>500,Valid,+200
+D5,<1,Invalid,Invalid
